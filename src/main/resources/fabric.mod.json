@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "livingstone",
+  "version": "${version}",
+  "name": "Living Stone",
+  "description": "Right-click a stone. It was hiding. Now it's your buddy.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.livingstone.LivingStoneMod"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
